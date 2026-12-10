@@ -1,5 +1,7 @@
 # Turn Engine
 
+[Built by Abhyudai Chauhan](https://abhy-c.github.io/)
+
 [Portfolio case study](https://abhy-c.github.io/projects/feedback-agents)
 
 **Stateless HTTP API for ACME's Dynamic Feedback Assistant**
@@ -326,7 +328,9 @@ curl -X GET http://localhost:8000/session/session-001 \
 
 ## License
 
-MIT. Keep the copyright and permission notices when distributing the code or substantial portions of it. See [LICENSE](LICENSE).
+This release uses the [Common Public Attribution License 1.0](LICENSE). Exhibit B specifies the on-screen credit and portfolio link for covered graphical interfaces, including in larger works.
+
+The [earlier release](https://github.com/abhy-c/Tell-Me-More-Bot/tree/abd9689d2ed8c8d14b0cde0ce7df239c197438dd) was published under the [MIT license](LICENSE-MIT). That file preserves the prior terms and copyright notices.
 
 ## Support
 

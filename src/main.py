@@ -35,7 +35,7 @@ async def lifespan(app: FastAPI):
 # Create FastAPI app
 app = FastAPI(
     title="Turn Engine",
-    description="Stateless HTTP API for ACME's Dynamic Feedback Assistant",
+    description="Stateless HTTP API for ACME's Dynamic Feedback Assistant.\n\n[Built by Abhyudai Chauhan](https://abhy-c.github.io/)",
     version="1.0.0",
     lifespan=lifespan
 )
